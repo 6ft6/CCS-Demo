@@ -41,6 +41,20 @@
           </a>
         </nav>
       </div>
+      <div class="language-selector">
+        <button class="flag-btn" onclick="switchLanguage('en')" title="English">
+          🇬🇧
+        </button>
+        <button class="flag-btn" onclick="switchLanguage('nl')" title="Nederlands">
+          🇳🇱
+        </button>
+        <button class="flag-btn" onclick="switchLanguage('de')" title="Deutsch">
+          🇩🇪
+        </button>
+        <button class="flag-btn" onclick="switchLanguage('fr')" title="Français">
+          🇫🇷
+        </button>
+      </div>
     </header>
     <main id="main-content" role="main">
       <h1 class="products-title">Products</h1>
@@ -50,27 +64,132 @@
             href="product-apple.html"
             class="emoji-box"
             aria-label="View Apple product details"
-            >🍏</a
-          >
-          <a href="product-apple.html">Go to Apple</a>
+            >
+            <div class="fruit-emoji">🍏</div>
+            <div class="fruit-name">Apple</div>
+            <div class="fruit-price">£2.54</div>
+            <div class="fruit-unit">per kg</div>
+          </a>
         </li>
         <li>
           <a
             href="product-banana.html"
             class="emoji-box"
             aria-label="View Banana product details"
-            >🍌</a
-          >
-          <a href="product-banana.html">Go to Banana</a>
+            >
+            <div class="fruit-emoji">🍌</div>
+            <div class="fruit-name">Banana</div>
+            <div class="fruit-price">€1.89</div>
+            <div class="fruit-unit">per kg</div>
+          </a>
         </li>
         <li>
           <a
             href="product-lemon.html"
             class="emoji-box"
             aria-label="View Lemon product details"
-            >🍋</a
-          >
-          <a href="product-lemon.html">Go to Lemon</a>
+            >
+            <div class="fruit-emoji">🍋</div>
+            <div class="fruit-name">Lemon</div>
+            <div class="fruit-price">€0.35</div>
+            <div class="fruit-unit">per stuk</div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="product-pear.html"
+            class="emoji-box"
+            aria-label="View Pear product details"
+            >
+            <div class="fruit-emoji">🍐</div>
+            <div class="fruit-name">Pear</div>
+            <div class="fruit-price">€3.49</div>
+            <div class="fruit-unit">per kg</div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="product-melon.html"
+            class="emoji-box"
+            aria-label="View Melon product details"
+            >
+            <div class="fruit-emoji">🍈</div>
+            <div class="fruit-name">Melon</div>
+            <div class="fruit-price">€2.99</div>
+            <div class="fruit-unit">per stuk</div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="product-grapes.html"
+            class="emoji-box"
+            aria-label="View Grapes product details"
+            >
+            <div class="fruit-emoji">🍇</div>
+            <div class="fruit-name">Grapes</div>
+            <div class="fruit-price">€4.99</div>
+            <div class="fruit-unit">per kg</div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="product-orange.html"
+            class="emoji-box"
+            aria-label="View Orange product details"
+            >
+            <div class="fruit-emoji">🍊</div>
+            <div class="fruit-name">Orange</div>
+            <div class="fruit-price">€2.49</div>
+            <div class="fruit-unit">per kg</div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="product-strawberry.html"
+            class="emoji-box"
+            aria-label="View Strawberry product details"
+            >
+            <div class="fruit-emoji">🍓</div>
+            <div class="fruit-name">Strawberry</div>
+            <div class="fruit-price">€3.99</div>
+            <div class="fruit-unit">per bakje</div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="product-kiwi.html"
+            class="emoji-box"
+            aria-label="View Kiwi product details"
+            >
+            <div class="fruit-emoji">🥝</div>
+            <div class="fruit-name">Kiwi</div>
+            <div class="fruit-price">€0.25</div>
+            <div class="fruit-unit">per stuk</div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="product-pineapple.html"
+            class="emoji-box"
+            aria-label="View Pineapple product details"
+            >
+            <div class="fruit-emoji">🍍</div>
+            <div class="fruit-name">Pineapple</div>
+            <div class="fruit-price">€2.49</div>
+            <div class="fruit-unit">per stuk</div>
+          </a>
+        </li>
+        <li>
+          <a
+            href="product-mango.html"
+            class="emoji-box"
+            aria-label="View Mango product details"
+            >
+            <div class="fruit-emoji">🥭</div>
+            <div class="fruit-name">Mango</div>
+            <div class="fruit-price">€1.99</div>
+            <div class="fruit-unit">per stuk</div>
+          </a>
         </li>
       </ul>
       <div class="quiz-promo">
@@ -87,5 +206,6 @@
       </div>
     </main>
     <script src="shop.js"></script>
+    <script src="translations.js"></script>
   </body>
 </html>

@@ -40,6 +40,20 @@
           </a>
         </nav>
       </div>
+      <div class="language-selector">
+        <button class="flag-btn" onclick="switchLanguage('en')" title="English">
+          🇬🇧
+        </button>
+        <button class="flag-btn" onclick="switchLanguage('nl')" title="Nederlands">
+          🇳🇱
+        </button>
+        <button class="flag-btn" onclick="switchLanguage('de')" title="Deutsch">
+          🇩🇪
+        </button>
+        <button class="flag-btn" onclick="switchLanguage('fr')" title="Français">
+          🇫🇷
+        </button>
+      </div>
     </header>
     <main id="main-content" role="main">
       <div class="content-box" style="text-align: center">
@@ -47,6 +61,10 @@
           🍏
         </div>
         <h1>Apple</h1>
+        <div class="product-price-info">
+          <span class="product-price">€2.99</span>
+          <span class="product-unit">per kg</span>
+        </div>
         <div class="product-desc" aria-label="Product description">
           Keeps the doctor away (unless you throw it at them).
         </div>
@@ -64,6 +82,7 @@
     </main>
     <script src="shop.js"></script>
     <script src="fruit-facts.js"></script>
+    <script src="translations.js"></script>
     <script>
       document.getElementById("addToBasket").onclick = function () {
         addToBasket("apple");
